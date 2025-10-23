@@ -1,0 +1,27 @@
+SUIUSDT:
+  exchange:
+    exchange1: MEXC
+    exchange2: ByBit
+  symbol:
+    ByBit: SUIUSDT
+    MEXC: SUIUSDT
+  is_active: true
+  coin1: SUI
+  coin2: USDT
+  tick_size:
+    ByBit: '0.0001'
+    MEXC: '0.0000'
+  dp_price:
+    ByBit: '.0001'
+    MEXC: '0.0000'
+  dp_qty:
+    ByBit: '.01'
+    MEXC: '0.00'
+  min_trading_qty: 0.432
+  min_profit: 0.02
+  trading_qty: 60
+  hedged_position: 600
+  max_slippage: 0.5
+  fee:
+    ByBit: 0.02
+    MEXC: 0

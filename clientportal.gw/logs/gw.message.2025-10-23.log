@@ -1,0 +1,3976 @@
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|717ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /sso/ping
+-> GET /sso/ping,200|940ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|916ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1653ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1567ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|758ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|690ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|973ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|736ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|698ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1076ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|681ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|892ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|728ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1359ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|695ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|709ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1522ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|685ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|850ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|752ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1190ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|827ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1571ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|702ms
+-> request: /sso/ping
+-> GET /sso/ping,200|1017ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|705ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|677ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|688ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|751ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|774ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|745ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|648ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|749ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|671ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|744ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|675ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|682ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|683ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|687ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|761ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|723ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|756ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|709ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|728ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1338ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|706ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1164ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|796ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /sso/ping
+-> GET /sso/ping,200|883ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|691ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1180ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|708ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|695ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|2719ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|711ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|677ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|974ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|929ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|668ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|721ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1349ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|704ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1279ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|740ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|745ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|747ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|676ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1180ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|833ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|656ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1284ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|732ms
+-> request: /sso/ping
+-> GET /sso/ping,200|856ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1374ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|682ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|707ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|699ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|705ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1373ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|671ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|705ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|669ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|761ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|673ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|673ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|698ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|687ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|736ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|689ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|704ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|670ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|676ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|709ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|675ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1231ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|722ms
+-> request: /sso/ping
+-> GET /sso/ping,200|886ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1136ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|693ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|952ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|741ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1333ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|678ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|664ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|826ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1219ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1382ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|837ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1364ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1022ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1410ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|717ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|730ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|887ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1043ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|792ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|827ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|732ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|720ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|866ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /sso/ping
+-> GET /sso/ping,200|953ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|806ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|746ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1212ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|686ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1406ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|714ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1243ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|765ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1224ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1492ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|690ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|685ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1207ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1126ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|804ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|690ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|704ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|684ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1464ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1510ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1179ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1192ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|678ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /sso/ping
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /sso/ping,200|875ms
+-> GET /v1/api/sso/validate?gw=1,401|819ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1377ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1173ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1190ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|675ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|689ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|955ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1414ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|809ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|676ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|760ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1329ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|699ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|731ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|701ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|718ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1586ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|907ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1196ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1284ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|733ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1004ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1434ms
+-> request: /sso/ping
+-> GET /sso/ping,200|917ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1322ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|720ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|729ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|725ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|2069ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|665ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|743ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|805ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|689ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|959ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1177ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|965ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|900ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|684ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|673ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|680ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1208ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1227ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|897ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1411ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|747ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|686ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|835ms
+-> request: /sso/ping
+-> GET /sso/ping,200|2191ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|692ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|752ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|827ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|691ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|890ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|694ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|708ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|742ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|692ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|808ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|830ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|815ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1181ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|692ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1079ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|675ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|669ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|725ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|724ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|716ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1114ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1222ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|794ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /sso/ping
+-> GET /sso/ping,200|974ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1160ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1309ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1274ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|684ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|693ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1969ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|827ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|753ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|796ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|813ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|674ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1228ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|721ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|671ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|718ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|739ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|688ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1180ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|814ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|839ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1239ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|740ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1260ms
+-> request: /sso/ping
+-> GET /sso/ping,200|887ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|750ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1241ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1237ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1232ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|798ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|794ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|711ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1242ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|680ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|670ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1195ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|696ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|884ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|765ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|695ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|671ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1174ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|738ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|764ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|697ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|834ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|787ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|2310ms
+-> request: /sso/ping
+-> GET /sso/ping,200|874ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1201ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|789ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|731ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|745ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|671ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|669ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|717ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1188ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|674ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|675ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|685ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|670ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|687ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|669ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1501ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|680ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|754ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1279ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1162ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|748ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|672ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|803ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|757ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /sso/ping
+-> GET /sso/ping,200|867ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1440ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|966ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|755ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1362ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|689ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1404ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|889ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|762ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|880ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|756ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|730ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|827ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|705ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|922ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|881ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|848ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|933ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|749ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|727ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|791ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|820ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|988ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|762ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /sso/ping
+-> GET /v1/api/sso/validate?gw=1,401|942ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /sso/ping,200|1046ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|768ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|680ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|668ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|863ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|726ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1112ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|706ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1124ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|819ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|803ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|678ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|778ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|728ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|742ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|666ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|674ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|836ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|668ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|774ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|670ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|685ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1174ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|672ms
+-> request: /sso/ping
+-> GET /sso/ping,200|868ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1175ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|783ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|706ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|688ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|975ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|808ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|717ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|679ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|659ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|770ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|765ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|723ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|668ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|712ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|683ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|813ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|706ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|659ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|666ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|877ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|666ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|676ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|652ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /sso/ping
+-> GET /sso/ping,200|832ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|649ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|657ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|697ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|741ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|666ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1176ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|658ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|666ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|644ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|654ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|788ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|651ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|658ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|810ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|685ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|782ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|647ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|678ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|791ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|655ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|715ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|668ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|743ms
+-> request: /sso/ping
+-> GET /sso/ping,200|985ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|684ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1717ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|844ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|815ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|732ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|703ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|678ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|808ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|852ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|747ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|747ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|761ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|734ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|835ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|757ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|701ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|685ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|802ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|699ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|714ms
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|776ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|808ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|731ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|732ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /sso/ping
+-> GET /sso/ping,200|1003ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1164ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|755ms
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+-> POST /v1/api/iserver/auth/status
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /css/reg-am/login.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+-> GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /css/reg-am/login.min.css
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /sso/lib/xyz.bundle.min.js
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+-> POST /sso/report
+-> POST /portal.proxy/v1/gstat/bulletins
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+-> GET /css/reg-am/login.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /css/reg-am/login.min.css
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+-> GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> POST /v1/api/iserver/auth/status
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+-> POST /sso/report
+-> POST /portal.proxy/v1/gstat/bulletins
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 POST /sso/report
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> GET /fonts/proxima-nova/proximanova-extrabold.woff2
+<- 200 GET /fonts/proxima-nova/proximanova-extrabold.woff2
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Dispatcher
+<- 302 POST /sso/Dispatcher
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|707ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|626ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|674ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|755ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|631ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|625ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|639ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|638ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1343ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|612ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|724ms
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|703ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1415ms
+-> POST /v1/api/iserver/auth/status
+uri /v1/api/iserver/auth/status failed
+java.net.UnknownHostException: No such host is known (api.ibkr.com)
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Inet4AddressImpl.java:43)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(InetAddress.java:1211)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1828)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:1139)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1818)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1688)
+	at java.base/java.net.InetAddress.getByName(InetAddress.java:1568)
+	at io.netty.util.internal.SocketUtils$8.run(SocketUtils.java:146)
+	at io.netty.util.internal.SocketUtils$8.run(SocketUtils.java:143)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at io.netty.util.internal.SocketUtils.addressByName(SocketUtils.java:143)
+	at io.netty.resolver.DefaultNameResolver.doResolve(DefaultNameResolver.java:43)
+	at io.netty.resolver.SimpleNameResolver.resolve(SimpleNameResolver.java:63)
+	at io.netty.resolver.SimpleNameResolver.resolve(SimpleNameResolver.java:55)
+	at io.netty.resolver.InetSocketAddressResolver.doResolve(InetSocketAddressResolver.java:57)
+	at io.netty.resolver.InetSocketAddressResolver.doResolve(InetSocketAddressResolver.java:32)
+	at io.netty.resolver.AbstractAddressResolver.resolve(AbstractAddressResolver.java:108)
+	at io.netty.bootstrap.Bootstrap.doResolveAndConnect0(Bootstrap.java:208)
+	at io.netty.bootstrap.Bootstrap.doResolveAndConnect(Bootstrap.java:170)
+	at io.netty.bootstrap.Bootstrap.connect(Bootstrap.java:145)
+	at io.vertx.core.net.impl.ChannelProvider.connect(ChannelProvider.java:38)
+	at io.vertx.core.http.impl.ConnectionManager$ChannelConnector.connect(ConnectionManager.java:537)
+	at io.vertx.core.http.impl.ConnectionManager$ConnQueue.createNewConnection(ConnectionManager.java:294)
+	at io.vertx.core.http.impl.ConnectionManager$ConnQueue.getConnection(ConnectionManager.java:237)
+	at io.vertx.core.http.impl.ConnectionManager.getConnectionForRequest(ConnectionManager.java:171)
+	at io.vertx.core.http.impl.HttpClientImpl.getConnectionForRequest(HttpClientImpl.java:950)
+	at io.vertx.core.http.impl.HttpClientRequestImpl.connect(HttpClientRequestImpl.java:745)
+	at io.vertx.core.http.impl.HttpClientRequestImpl.write(HttpClientRequestImpl.java:867)
+	at io.vertx.core.http.impl.HttpClientRequestImpl.end(HttpClientRequestImpl.java:358)
+	at ibgroup.web.core.clientportal.gw.http.HttpProxy.lambda$internalProxy$9(HttpProxy.java:151)
+	at io.vertx.core.http.impl.HttpServerRequestImpl.handleEnd(HttpServerRequestImpl.java:418)
+	at io.vertx.core.http.impl.ServerConnection.handleLastHttpContent(ServerConnection.java:475)
+	at io.vertx.core.http.impl.ServerConnection.processMessage(ServerConnection.java:446)
+	at io.vertx.core.http.impl.ServerConnection.handleMessage(ServerConnection.java:156)
+	at io.vertx.core.http.impl.HttpServerImpl$ServerHandlerWithWebSockets.handleMessage(HttpServerImpl.java:705)
+	at io.vertx.core.http.impl.HttpServerImpl$ServerHandlerWithWebSockets.handleMessage(HttpServerImpl.java:614)
+	at io.vertx.core.net.impl.VertxHandler.lambda$channelRead$1(VertxHandler.java:150)
+	at io.vertx.core.impl.ContextImpl.lambda$wrapTask$2(ContextImpl.java:342)
+	at io.vertx.core.impl.ContextImpl.executeFromIO(ContextImpl.java:200)
+	at io.vertx.core.net.impl.VertxHandler.channelRead(VertxHandler.java:148)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:340)
+	at io.netty.channel.ChannelInboundHandlerAdapter.channelRead(ChannelInboundHandlerAdapter.java:86)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:340)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:310)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:284)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:340)
+	at io.netty.handler.ssl.SslHandler.unwrap(SslHandler.java:1336)
+	at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1127)
+	at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1162)
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:489)
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:428)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:265)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:340)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1359)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:935)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:134)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:645)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysPlain(NioEventLoop.java:545)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:499)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:459)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:858)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+-> POST /v1/api/iserver/auth/status
+uri /v1/api/iserver/auth/status failed
+java.net.UnknownHostException: No such host is known (api.ibkr.com)
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Inet4AddressImpl.java:43)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(InetAddress.java:1211)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1828)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:1139)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1818)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1688)
+	at java.base/java.net.InetAddress.getByName(InetAddress.java:1568)
+	at io.netty.util.internal.SocketUtils$8.run(SocketUtils.java:146)
+	at io.netty.util.internal.SocketUtils$8.run(SocketUtils.java:143)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at io.netty.util.internal.SocketUtils.addressByName(SocketUtils.java:143)
+	at io.netty.resolver.DefaultNameResolver.doResolve(DefaultNameResolver.java:43)
+	at io.netty.resolver.SimpleNameResolver.resolve(SimpleNameResolver.java:63)
+	at io.netty.resolver.SimpleNameResolver.resolve(SimpleNameResolver.java:55)
+	at io.netty.resolver.InetSocketAddressResolver.doResolve(InetSocketAddressResolver.java:57)
+	at io.netty.resolver.InetSocketAddressResolver.doResolve(InetSocketAddressResolver.java:32)
+	at io.netty.resolver.AbstractAddressResolver.resolve(AbstractAddressResolver.java:108)
+	at io.netty.bootstrap.Bootstrap.doResolveAndConnect0(Bootstrap.java:208)
+	at io.netty.bootstrap.Bootstrap.doResolveAndConnect(Bootstrap.java:170)
+	at io.netty.bootstrap.Bootstrap.connect(Bootstrap.java:145)
+	at io.vertx.core.net.impl.ChannelProvider.connect(ChannelProvider.java:38)
+	at io.vertx.core.http.impl.ConnectionManager$ChannelConnector.connect(ConnectionManager.java:537)
+	at io.vertx.core.http.impl.ConnectionManager$ConnQueue.createNewConnection(ConnectionManager.java:294)
+	at io.vertx.core.http.impl.ConnectionManager$ConnQueue.getConnection(ConnectionManager.java:237)
+	at io.vertx.core.http.impl.ConnectionManager.getConnectionForRequest(ConnectionManager.java:171)
+	at io.vertx.core.http.impl.HttpClientImpl.getConnectionForRequest(HttpClientImpl.java:950)
+	at io.vertx.core.http.impl.HttpClientRequestImpl.connect(HttpClientRequestImpl.java:745)
+	at io.vertx.core.http.impl.HttpClientRequestImpl.write(HttpClientRequestImpl.java:867)
+	at io.vertx.core.http.impl.HttpClientRequestImpl.end(HttpClientRequestImpl.java:358)
+	at ibgroup.web.core.clientportal.gw.http.HttpProxy.lambda$internalProxy$9(HttpProxy.java:151)
+	at io.vertx.core.http.impl.HttpServerRequestImpl.handleEnd(HttpServerRequestImpl.java:418)
+	at io.vertx.core.http.impl.ServerConnection.handleLastHttpContent(ServerConnection.java:475)
+	at io.vertx.core.http.impl.ServerConnection.processMessage(ServerConnection.java:446)
+	at io.vertx.core.http.impl.ServerConnection.handleMessage(ServerConnection.java:156)
+	at io.vertx.core.http.impl.HttpServerImpl$ServerHandlerWithWebSockets.handleMessage(HttpServerImpl.java:705)
+	at io.vertx.core.http.impl.HttpServerImpl$ServerHandlerWithWebSockets.handleMessage(HttpServerImpl.java:614)
+	at io.vertx.core.net.impl.VertxHandler.lambda$channelRead$1(VertxHandler.java:150)
+	at io.vertx.core.impl.ContextImpl.lambda$wrapTask$2(ContextImpl.java:342)
+	at io.vertx.core.impl.ContextImpl.executeFromIO(ContextImpl.java:200)
+	at io.vertx.core.net.impl.VertxHandler.channelRead(VertxHandler.java:148)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:340)
+	at io.netty.channel.ChannelInboundHandlerAdapter.channelRead(ChannelInboundHandlerAdapter.java:86)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:340)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:310)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:284)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:340)
+	at io.netty.handler.ssl.SslHandler.unwrap(SslHandler.java:1336)
+	at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1127)
+	at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1162)
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:489)
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:428)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:265)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:340)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1359)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:935)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:134)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:645)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysPlain(NioEventLoop.java:545)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:499)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:459)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:858)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+-> POST /v1/api/iserver/auth/status
+uri /v1/api/iserver/auth/status failed
+java.net.UnknownHostException: No such host is known (api.ibkr.com)
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Inet4AddressImpl.java:43)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(InetAddress.java:1211)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1828)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:1139)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1818)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1688)
+	at java.base/java.net.InetAddress.getByName(InetAddress.java:1568)
+	at io.netty.util.internal.SocketUtils$8.run(SocketUtils.java:146)
+	at io.netty.util.internal.SocketUtils$8.run(SocketUtils.java:143)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at io.netty.util.internal.SocketUtils.addressByName(SocketUtils.java:143)
+	at io.netty.resolver.DefaultNameResolver.doResolve(DefaultNameResolver.java:43)
+	at io.netty.resolver.SimpleNameResolver.resolve(SimpleNameResolver.java:63)
+	at io.netty.resolver.SimpleNameResolver.resolve(SimpleNameResolver.java:55)
+	at io.netty.resolver.InetSocketAddressResolver.doResolve(InetSocketAddressResolver.java:57)
+	at io.netty.resolver.InetSocketAddressResolver.doResolve(InetSocketAddressResolver.java:32)
+	at io.netty.resolver.AbstractAddressResolver.resolve(AbstractAddressResolver.java:108)
+	at io.netty.bootstrap.Bootstrap.doResolveAndConnect0(Bootstrap.java:208)
+	at io.netty.bootstrap.Bootstrap.doResolveAndConnect(Bootstrap.java:170)
+	at io.netty.bootstrap.Bootstrap.connect(Bootstrap.java:145)
+	at io.vertx.core.net.impl.ChannelProvider.connect(ChannelProvider.java:38)
+	at io.vertx.core.http.impl.ConnectionManager$ChannelConnector.connect(ConnectionManager.java:537)
+	at io.vertx.core.http.impl.ConnectionManager$ConnQueue.createNewConnection(ConnectionManager.java:294)
+	at io.vertx.core.http.impl.ConnectionManager$ConnQueue.getConnection(ConnectionManager.java:237)
+	at io.vertx.core.http.impl.ConnectionManager.getConnectionForRequest(ConnectionManager.java:171)
+	at io.vertx.core.http.impl.HttpClientImpl.getConnectionForRequest(HttpClientImpl.java:950)
+	at io.vertx.core.http.impl.HttpClientRequestImpl.connect(HttpClientRequestImpl.java:745)
+	at io.vertx.core.http.impl.HttpClientRequestImpl.write(HttpClientRequestImpl.java:867)
+	at io.vertx.core.http.impl.HttpClientRequestImpl.end(HttpClientRequestImpl.java:358)
+	at ibgroup.web.core.clientportal.gw.http.HttpProxy.lambda$internalProxy$9(HttpProxy.java:151)
+	at io.vertx.core.http.impl.HttpServerRequestImpl.handleEnd(HttpServerRequestImpl.java:418)
+	at io.vertx.core.http.impl.ServerConnection.handleLastHttpContent(ServerConnection.java:475)
+	at io.vertx.core.http.impl.ServerConnection.processMessage(ServerConnection.java:446)
+	at io.vertx.core.http.impl.ServerConnection.handleMessage(ServerConnection.java:156)
+	at io.vertx.core.http.impl.HttpServerImpl$ServerHandlerWithWebSockets.handleMessage(HttpServerImpl.java:705)
+	at io.vertx.core.http.impl.HttpServerImpl$ServerHandlerWithWebSockets.handleMessage(HttpServerImpl.java:614)
+	at io.vertx.core.net.impl.VertxHandler.lambda$channelRead$1(VertxHandler.java:150)
+	at io.vertx.core.impl.ContextImpl.lambda$wrapTask$2(ContextImpl.java:342)
+	at io.vertx.core.impl.ContextImpl.executeFromIO(ContextImpl.java:200)
+	at io.vertx.core.net.impl.VertxHandler.channelRead(VertxHandler.java:148)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:340)
+	at io.netty.channel.ChannelInboundHandlerAdapter.channelRead(ChannelInboundHandlerAdapter.java:86)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:340)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:310)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:284)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:340)
+	at io.netty.handler.ssl.SslHandler.unwrap(SslHandler.java:1336)
+	at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1127)
+	at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1162)
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:489)
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:428)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:265)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:340)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1359)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:362)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:348)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:935)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:134)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:645)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysPlain(NioEventLoop.java:545)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:499)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:459)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:858)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+-> POST /v1/api/iserver/auth/status
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+-> GET /css/reg-am/login.min.css
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 GET /css/reg-am/login.min.css
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+-> POST /sso/report
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+-> POST /portal.proxy/v1/gstat/bulletins
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+<- 200 POST /sso/report
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> GET /fonts/proxima-nova/proximanova-extrabold.woff2
+<- 200 GET /fonts/proxima-nova/proximanova-extrabold.woff2
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Dispatcher
+<- 302 POST /sso/Dispatcher
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|621ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|451ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|1089ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|741ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|1316ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|755ms
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1215ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|607ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|595ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|626ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|607ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1098ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|881ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|764ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|601ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1016ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|4081ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|901ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1010ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|991ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|645ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1154ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|609ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|714ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|629ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|630ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|613ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1198ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|596ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|607ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|676ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|626ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|599ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|680ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|647ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|516ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1017ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1149ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|400ms
+-> GET /v1/api/sso/validate?gw=1,401|529ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|777ms
+-> GET /v1/api/sso/validate?gw=1,401|858ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|251ms
+-> GET /v1/api/sso/validate?gw=1,401|616ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|547ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|382ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|403ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|383ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|402ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|447ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|526ms
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|799ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|755ms
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|776ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|889ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|821ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|733ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|873ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|951ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1523ms
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|738ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|745ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|749ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1238ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|771ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|733ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|932ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|770ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|743ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|759ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|759ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|757ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|775ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|815ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|807ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1218ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|763ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1307ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|765ms
+-> GET /v1/api/sso/validate?gw=1,401|823ms
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|895ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|814ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|819ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1356ms
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|781ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|744ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1153ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1293ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|753ms
+-> GET /v1/api/sso/validate?gw=1,401|783ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|734ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|764ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1173ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1190ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|770ms
+-> GET /v1/api/sso/validate?gw=1,401|750ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|753ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|749ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|768ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|747ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|763ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|777ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|737ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|774ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|862ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|882ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|746ms
+-> GET /v1/api/sso/validate?gw=1,401|1010ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|745ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|793ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|758ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|789ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|749ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1011ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|753ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1397ms
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|760ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1445ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|741ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|692ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|733ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|823ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|743ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|798ms
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|729ms
+-> GET /v1/api/sso/validate?gw=1,401|1380ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1006ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|733ms
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+-> POST /v1/api/iserver/auth/status
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /css/reg-am/login.min.css
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /css/reg-am/login.min.css
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /sso/lib/xyz.bundle.min.js
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+-> POST /sso/report
+-> POST /portal.proxy/v1/gstat/bulletins
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> GET /fonts/proxima-nova/proximanova-extrabold.woff2
+<- 200 GET /fonts/proxima-nova/proximanova-extrabold.woff2
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /css/reg-am/login.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+-> POST /v1/api/iserver/auth/status
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /css/fontawesome-6.4.2/all.min.css
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /css/reg-am/login.min.css
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /sso/lib/xyz.bundle.min.js
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+-> POST /sso/report
+-> POST /portal.proxy/v1/gstat/bulletins
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> GET /fonts/proxima-nova/proximanova-extrabold.woff2
+<- 200 GET /fonts/proxima-nova/proximanova-extrabold.woff2
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /css/reg-am/login.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /css/reg-am/login.min.css
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /sso/lib/xyz.bundle.min.js
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+-> POST /sso/report
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> POST /portal.proxy/v1/gstat/bulletins
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> GET /fonts/proxima-nova/proximanova-extrabold.woff2
+<- 200 GET /fonts/proxima-nova/proximanova-extrabold.woff2
+-> POST /sso/Authenticator
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Dispatcher
+-> POST /v1/api/iserver/auth/status
+<- 302 POST /sso/Dispatcher
+-> request: /v1/api/sso/validate?gw=1
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|765ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1007ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|733ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|761ms
+-> GET /v1/api/sso/validate?gw=1,401|694ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1094ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|746ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|924ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|820ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|858ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|704ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|3441ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|749ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|763ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|710ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|747ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|854ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|786ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|707ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1317ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|710ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|757ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|682ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|730ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|708ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|707ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|707ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|699ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|686ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|952ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|705ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|935ms
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|799ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|676ms
+-> GET /v1/api/sso/validate?gw=1,401|728ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|719ms
+-> GET /v1/api/sso/validate?gw=1,401|719ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|696ms
+-> GET /v1/api/sso/validate?gw=1,401|1041ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|730ms
+-> GET /v1/api/sso/validate?gw=1,401|779ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|789ms
+-> GET /v1/api/sso/validate?gw=1,401|812ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|788ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|853ms
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|752ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|717ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|751ms
+-> GET /v1/api/sso/validate?gw=1,401|1085ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|857ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|742ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|765ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|777ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|771ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|728ms
+-> GET /v1/api/iserver/auth/status
+<- 401 GET /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|727ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|772ms
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|603ms
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|706ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|397ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|540ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|841ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|770ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|886ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|769ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|739ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|738ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|991ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|831ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|434ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1419ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|765ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|381ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|808ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|741ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|871ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|783ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|380ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|399ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|665ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|391ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|482ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|693ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|448ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|429ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|615ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|456ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|379ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|640ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|774ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|437ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|790ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|502ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|630ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|656ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|376ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|390ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1166ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|658ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|380ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|633ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|802ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|736ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|887ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|995ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|758ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|723ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|400ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|432ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|415ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|369ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|413ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|377ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|559ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|497ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|402ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|389ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|377ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|669ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|731ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|764ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|769ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|749ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|991ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|757ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|746ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|734ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1922ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|534ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|367ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|582ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|2311ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|409ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|396ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|382ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|409ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|615ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|357ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|593ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|652ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|386ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|806ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|493ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1047ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|525ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|783ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|404ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|432ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|642ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|468ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|385ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|645ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|483ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|464ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|610ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|377ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|530ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|622ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|579ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|532ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|605ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|808ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|382ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|725ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|984ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|788ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|748ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|717ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1504ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|777ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|720ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|747ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|760ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|1034ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|801ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|711ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|547ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|581ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|526ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|404ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|397ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|693ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|410ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|451ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|739ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|383ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|398ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|422ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|427ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|397ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|784ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|402ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|495ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|677ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|406ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|407ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|387ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|409ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|593ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|534ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|412ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|2074ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|624ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|624ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|484ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|364ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|427ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|736ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|835ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|761ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|753ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|746ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|797ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|953ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|749ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|727ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|731ms
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|886ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|641ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|355ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|720ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|400ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|397ms
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/iserver/auth/status
+-> GET /v1/api/sso/validate?gw=1,401|604ms
+<- 401 POST /v1/api/iserver/auth/status

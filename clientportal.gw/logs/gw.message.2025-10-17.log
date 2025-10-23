@@ -1,0 +1,1424 @@
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+-> GET /css/reg-am/login.min.css
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /css/reg-am/login.min.css
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+-> GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+-> POST /sso/report
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+-> POST /portal.proxy/v1/gstat/bulletins
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+-> GET /images/web/favicons/home-screen-icon-128x128.png
+<- 200 GET /images/web/favicons/home-screen-icon-128x128.png
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /css/reg-am/login.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /css/reg-am/login.min.css
+-> GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+-> POST /sso/report
+-> POST /portal.proxy/v1/gstat/bulletins
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /css/reg-am/login.min.css
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /css/reg-am/login.min.css
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /sso/lib/xyz.bundle.min.js
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> POST /sso/report
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+-> POST /portal.proxy/v1/gstat/bulletins
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> GET /fonts/proxima-nova/proximanova-extrabold.woff2
+<- 200 GET /fonts/proxima-nova/proximanova-extrabold.woff2
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/reg-am/login.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /css/reg-am/login.min.css
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+-> GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+-> POST /sso/report
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> POST /portal.proxy/v1/gstat/bulletins
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> GET /fonts/proxima-nova/proximanova-extrabold.woff2
+<- 200 GET /fonts/proxima-nova/proximanova-extrabold.woff2
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Dispatcher
+<- 302 POST /sso/Dispatcher
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,200|404ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/one/user,200|673ms
+-> request: /v1/api/ssodh/st
+-> sso GET https://api.ibkr.com/v1/api/ssodh/st
+-> request: /sso/Authenticator?ACTION=PUBLISH_TST&RESP_TYPE=JSON&DEVICE_ID=15c74f35|E4-C7-67-68-E7-82
+-> sso GET https://api.ibkr.com/sso/Authenticator?ACTION=PUBLISH_TST&RESP_TYPE=JSON&DEVICE_ID=15c74f35|E4-C7-67-68-E7-82
+<- 200 GET https://api.ibkr.com/sso/Authenticator?ACTION=PUBLISH_TST&RESP_TYPE=JSON&DEVICE_ID=15c74f35|E4-C7-67-68-E7-82 0
+-> request: /v1/api/iserver/auth/status
+-> GET /v1/api/iserver/auth/status,200|176ms
+-> request: /v1/api/iserver/auth/ssodh/init
+-> POST https://api.ibkr.com/v1/api/iserver/auth/ssodh/init,200|2565ms
+-> request: /v1/api/iserver/accounts
+-> GET /v1/api/iserver/accounts,200|161ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|513ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|448ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|152ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|151ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,200|188ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/sso/validate?gw=1,200|188ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/one/user,200|174ms
+-> GET /v1/api/one/user,200|318ms
+-> POST /v1/api/iserver/account/trades
+<- 405 POST /v1/api/iserver/account/trades
+-> POST /v1/api/iserver/account/trades
+<- 405 POST /v1/api/iserver/account/trades
+-> POST /v1/api/iserver/account/trades
+<- 405 POST /v1/api/iserver/account/trades
+-> GET /v1/api/one/user
+<- 200 GET /v1/api/one/user
+-> POST /v1/api/iserver/account/trades
+<- 400 POST /v1/api/iserver/account/trades
+-> request: /sso/ping
+-> GET /sso/ping,200|565ms
+-> GET /v1/api/one/user
+<- 200 GET /v1/api/one/user
+-> POST /v1/api/iserver/account/trades
+<- 400 POST /v1/api/iserver/account/trades
+-> GET /v1/api/one/user
+<- 200 GET /v1/api/one/user
+-> POST /v1/api/portfolio/U21124934/positions
+<- 200 POST /v1/api/portfolio/U21124934/positions
+-> POST /v1/api/iserver/account/trades
+<- 400 POST /v1/api/iserver/account/trades
+-> request: /sso/ping
+-> GET /sso/ping,200|1437ms
+-> request: /sso/ping
+-> GET /sso/ping,200|562ms
+-> request: /sso/ping
+-> request: /sso/ping
+-> GET /sso/ping,200|1235ms
+-> request: /sso/ping
+-> GET /sso/ping,200|579ms
+-> GET /v1/api/one/user
+<- 200 GET /v1/api/one/user
+-> POST /v1/api/portfolio/U21124934/positions
+<- 200 POST /v1/api/portfolio/U21124934/positions
+-> GET /v1/api/iserver/account/trades
+<- 400 GET /v1/api/iserver/account/trades
+-> GET /v1/api/one/user
+<- 200 GET /v1/api/one/user
+-> POST /v1/api/portfolio/U21124934/positions
+<- 200 POST /v1/api/portfolio/U21124934/positions
+-> GET /v1/api/iserver/account/trades
+<- 400 GET /v1/api/iserver/account/trades
+-> GET /v1/api/one/user
+<- 200 GET /v1/api/one/user
+-> POST /v1/api/portfolio/U21124934/positions
+<- 200 POST /v1/api/portfolio/U21124934/positions
+-> GET /v1/api/iserver/account/trades
+<- 400 GET /v1/api/iserver/account/trades
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /v1/api/iserver/auth/status
+-> request: /sso/ping
+-> GET /sso/ping,200|700ms
+-> GET /v1/api/one/user
+<- 200 GET /v1/api/one/user
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/portfolio/U21124934/positions
+-> GET /v1/api/sso/validate?gw=1,200|579ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/one/user,200|416ms
+<- 200 POST /v1/api/portfolio/U21124934/positions
+-> GET /v1/api/iserver/account/trades
+<- 400 GET /v1/api/iserver/account/trades
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /v1/api/iserver/auth/status
+-> request: /v1/api/ssodh/st
+-> sso GET https://api.ibkr.com/v1/api/ssodh/st
+-> request: /v1/api/iserver/auth/status
+-> GET /v1/api/iserver/auth/status,200|180ms
+-> request: /v1/api/iserver/auth/ssodh/init
+-> POST https://api.ibkr.com/v1/api/iserver/auth/ssodh/init,200|2421ms
+-> request: /v1/api/iserver/accounts
+-> GET /v1/api/iserver/accounts,200|174ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|154ms
+-> GET /v1/api/one/user
+<- 200 GET /v1/api/one/user
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/portfolio/U21124934/positions
+-> GET /v1/api/sso/validate?gw=1,200|174ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+<- 200 POST /v1/api/portfolio/U21124934/positions
+-> POST /v1/api/iserver/account/trades
+<- 405 POST /v1/api/iserver/account/trades
+-> GET /v1/api/one/user,200|635ms
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /v1/api/iserver/auth/status
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|420ms
+-> GET /v1/api/one/user
+<- 200 GET /v1/api/one/user
+-> request: /v1/api/sso/validate?gw=1
+-> POST /v1/api/portfolio/U21124934/positions
+-> GET /v1/api/sso/validate?gw=1,200|154ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+<- 200 POST /v1/api/portfolio/U21124934/positions
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/one/user,200|242ms
+<- 200 GET /v1/api/iserver/account/trades
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /v1/api/iserver/auth/status
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|155ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|405ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|176ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|211ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|193ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|185ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|159ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|172ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|192ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|141ms
+-> request: /sso/ping
+-> GET /sso/ping,200|568ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|135ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|150ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|166ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|406ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|303ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|145ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|330ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|406ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|327ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|179ms
+-> request: /sso/ping
+-> GET /sso/ping,200|586ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|486ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|171ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|150ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|174ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|160ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|431ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|139ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|162ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|143ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|310ms
+-> request: /sso/ping
+-> GET /sso/ping,200|544ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|156ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|343ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|287ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|182ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|413ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|153ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|299ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|146ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|411ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|157ms
+-> request: /sso/ping
+-> GET /sso/ping,200|871ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|201ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|194ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|320ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|486ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|499ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|859ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|172ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|173ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,200|140ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/sso/validate?gw=1,200|157ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/one/user,200|488ms
+-> GET /v1/api/one/user,200|520ms
+-> request: /sso/ping
+-> GET /sso/ping,200|599ms
+-> request: /sso/ping
+-> GET /sso/ping,200|604ms
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/reg-am/login.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+<- 200 GET /css/reg-am/login.min.css
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /sso/lib/xyz.bundle.min.js
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+-> POST /sso/report
+-> POST /portal.proxy/v1/gstat/bulletins
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/reg-am/login.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+<- 200 GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+<- 200 GET /css/reg-am/login.min.css
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> POST /sso/report
+-> POST /portal.proxy/v1/gstat/bulletins
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> request: /sso/ping
+-> GET /sso/ping,200|821ms
+-> request: /sso/ping
+-> GET /sso/ping,200|905ms
+-> request: /sso/ping
+-> request: /sso/ping
+-> request: /sso/ping
+-> GET /sso/ping,200|1647ms
+-> GET /sso/ping,200|1371ms
+-> GET /sso/ping,200|1369ms
+-> request: /sso/ping
+-> GET /sso/ping,200|565ms
+-> request: /sso/ping
+-> GET /sso/ping,200|659ms
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+-> GET /css/reg-am/login.min.css
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /css/reg-am/login.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+-> GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+-> POST /sso/report
+-> POST /portal.proxy/v1/gstat/bulletins
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> request: /sso/ping
+-> GET /sso/ping,200|472ms
+-> request: /sso/ping
+-> GET /sso/ping,200|620ms
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+-> GET /css/reg-am/login.min.css
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /css/reg-am/login.min.css
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+-> GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+<- 200 GET /sso/lib/xyz.bundle.min.js
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+-> POST /sso/report
+-> POST /portal.proxy/v1/gstat/bulletins
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /css/reg-am/login.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /css/reg-am/login.min.css
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /sso/lib/xyz.bundle.min.js
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> POST /sso/report
+-> POST /portal.proxy/v1/gstat/bulletins
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> request: /sso/ping
+-> GET /sso/ping,200|861ms
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|801ms
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|372ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|1810ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|375ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|426ms
+-> request: /sso/ping
+-> GET /sso/ping,200|574ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|571ms
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|549ms
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|569ms
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/one/user
+<- 401 GET /v1/api/one/user
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|566ms
+-> request: /sso/ping
+-> GET /sso/ping,200|601ms
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> POST /v1/api/iserver/auth/status
+<- 401 POST /v1/api/iserver/auth/status
+-> request: /sso/ping
+-> GET /sso/ping,200|938ms
+-> request: /sso/ping
+-> GET /sso/ping,200|559ms
+-> request: /sso/ping
+-> GET /sso/ping,200|687ms
+-> request: /sso/ping
+-> GET /sso/ping,200|1517ms
+-> request: /sso/ping
+-> GET /sso/ping,200|638ms
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/reg-am/login.min.css
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /css/reg-am/login.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+-> GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> POST /sso/report
+-> POST /portal.proxy/v1/gstat/bulletins
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> GET /fonts/proxima-nova/proximanova-extrabold.woff2
+<- 200 GET /fonts/proxima-nova/proximanova-extrabold.woff2
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Authenticator
+<- 200 POST /sso/Authenticator
+-> POST /sso/Dispatcher
+<- 302 POST /sso/Dispatcher
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,200|543ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/one/user,200|1107ms
+-> request: /v1/api/ssodh/st
+-> sso GET https://api.ibkr.com/v1/api/ssodh/st
+-> request: /v1/api/iserver/auth/status
+-> GET /v1/api/iserver/auth/status,200|273ms
+-> request: /v1/api/iserver/auth/ssodh/init
+-> POST https://api.ibkr.com/v1/api/iserver/auth/ssodh/init,200|2560ms
+-> request: /v1/api/iserver/accounts
+-> GET /v1/api/iserver/accounts,200|159ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|193ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|192ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|287ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|402ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,200|209ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/sso/validate?gw=1,200|209ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/one/user,200|144ms
+-> GET /v1/api/one/user,200|144ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/None/orders
+<- 405 GET /v1/api/iserver/account/None/orders
+-> GET /v1/api/sso/validate?gw=1,200|286ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/one/user,200|204ms
+-> GET /v1/api/iserver/account/None/orders
+<- 405 GET /v1/api/iserver/account/None/orders
+-> GET /v1/api/iserver/account/None/orders
+<- 405 GET /v1/api/iserver/account/None/orders
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/None/orders
+<- 405 GET /v1/api/iserver/account/None/orders
+-> GET /v1/api/iserver/account/None/orders
+-> GET /v1/api/sso/validate?gw=1,200|1202ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/one/user,200|518ms
+<- 405 GET /v1/api/iserver/account/None/orders
+-> GET /v1/api/iserver/account/None/orders
+<- 405 GET /v1/api/iserver/account/None/orders
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,200|382ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+<- 200 GET /v1/api/iserver/account/trades
+-> GET /v1/api/one/user,200|535ms
+-> request: /sso/ping
+-> GET /sso/ping,200|551ms
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 400 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,200|816ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/one/user,200|615ms
+<- 400 GET /v1/api/iserver/account/trades
+-> request: /v1/api/ssodh/st
+-> sso GET https://api.ibkr.com/v1/api/ssodh/st
+-> GET /v1/api/iserver/account/trades
+<- 400 GET /v1/api/iserver/account/trades
+-> request: /v1/api/iserver/auth/status
+-> GET /v1/api/iserver/auth/status,200|1047ms
+-> request: /v1/api/iserver/auth/ssodh/init
+-> POST https://api.ibkr.com/v1/api/iserver/auth/ssodh/init,200|2448ms
+-> request: /v1/api/iserver/accounts
+-> GET /v1/api/iserver/accounts,200|487ms
+-> POST /v1/api/iserver/auth/status
+<- 200 POST /v1/api/iserver/auth/status
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 200 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,200|223ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/one/user,200|169ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|156ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|161ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|164ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|143ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|232ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|231ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|420ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|432ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|237ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|446ms
+-> request: /sso/ping
+-> GET /sso/ping,200|620ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|600ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|651ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|564ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|219ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|464ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|162ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|263ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|504ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|270ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|365ms
+-> request: /sso/ping
+-> GET /sso/ping,200|595ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|650ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|167ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|476ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|266ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|184ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|166ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|152ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|174ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|1113ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|402ms
+-> request: /sso/ping
+-> GET /sso/ping,200|734ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|513ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|253ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|216ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|214ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|215ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|160ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|210ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|159ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|532ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|239ms
+-> request: /sso/ping
+-> GET /sso/ping,200|562ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|190ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|402ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|321ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|165ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|904ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|160ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|185ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|339ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|432ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|159ms
+-> request: /sso/ping
+-> GET /sso/ping,200|914ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|898ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|503ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|909ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|164ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|430ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|175ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|288ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|193ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|161ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|143ms
+-> request: /sso/ping
+-> GET /sso/ping,200|673ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|145ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|159ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|432ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|173ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|515ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|501ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|644ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|493ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|175ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|160ms
+-> request: /sso/ping
+-> GET /sso/ping,200|672ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|169ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|412ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|167ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|164ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|161ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|181ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|161ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|343ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|173ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|209ms
+-> request: /sso/ping
+-> GET /sso/ping,200|662ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|314ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|175ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|172ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|1527ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|161ms
+-> request: /v1/api/tickle
+-> GET /v1/api/tickle,200|168ms
+-> request: /v1/api/sso/validate?gw=1
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,200|154ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/sso/validate?gw=1,200|170ms
+-> request: /v1/api/one/user
+-> request: /v1/api/ssodh/init
+-> sso GET https://api.ibkr.com/v1/api/ssodh/init
+-> GET /v1/api/one/user,200|564ms
+-> GET /v1/api/one/user,200|579ms
+-> request: /sso/ping
+-> GET /sso/ping,200|667ms
+-> GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+<- 200 GET /sso/Login?forwardTo=22&RL=1&ip2loc=US
+-> GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/fontawesome-6.4.2/all.min.css
+<- 200 GET /css/fontawesome-6.4.2/all.min.css
+<- 200 GET /css/bootstrap-5.2.2/bootstrap.min.css
+-> GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /css/reg-am/login.min.css
+<- 200 GET /css/bootstrap-switch-3.3.2/bootstrap-switch.min.css
+-> GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /css/reg-am/login.min.css
+-> GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+-> GET /sso/lib/xyz.bundle.min.js
+-> GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+<- 200 GET /css/ibkr/theme-ibkr-portal.min.css
+<- 200 GET /scripts/common/js/jquery-3.7.0/jquery.min.js
+<- 200 GET /sso/lib/xyz.bundle.min.js
+<- 200 GET /scripts/common/js/bootstrap-5.2.2/bootstrap.bundle.min.js
+-> GET /images/common/logos/ibkr/interactive-brokers.svg
+-> GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+-> GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Regular.woff2
+<- 200 GET /images/common/logos/ibkr/interactive-brokers.svg
+<- 200 GET /fonts/proxima-nova/Proxima-Nova-Semibold.woff2
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-solid-900.woff2
+-> POST /sso/report
+-> POST /portal.proxy/v1/gstat/bulletins
+<- 200 GET /fonts/fontawesome-6.4.2/webfonts/fa-brands-400.woff2
+<- 204 POST /portal.proxy/v1/gstat/bulletins
+<- 200 POST /sso/report
+-> request: /sso/ping
+-> GET /sso/ping,200|586ms
+-> request: /sso/ping
+-> GET /sso/ping,200|921ms
+-> request: /sso/ping
+-> GET /sso/ping,200|903ms
+-> request: /sso/ping
+-> GET /sso/ping,200|932ms
+-> request: /sso/ping
+-> GET /sso/ping,200|903ms
+-> request: /sso/ping
+-> GET /sso/ping,200|878ms
+-> request: /sso/ping
+-> GET /sso/ping,200|872ms
+-> request: /sso/ping
+-> GET /sso/ping,200|868ms
+-> request: /sso/ping
+-> GET /sso/ping,200|890ms
+-> request: /sso/ping
+-> GET /sso/ping,200|903ms
+-> request: /sso/ping
+-> GET /sso/ping,200|872ms
+-> request: /sso/ping
+-> GET /sso/ping,200|885ms
+-> request: /sso/ping
+-> GET /sso/ping,200|911ms
+-> request: /sso/ping
+-> GET /sso/ping,200|1028ms
+-> request: /sso/ping
+-> GET /sso/ping,200|890ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|704ms
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|732ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|829ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|828ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/sso/validate?gw=1,401|835ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|713ms
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|730ms
+-> request: /sso/ping
+-> GET /sso/ping,200|998ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|865ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|720ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|689ms
+-> request: /sso/ping
+-> GET /sso/ping,200|953ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|689ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /sso/ping
+-> GET /sso/ping,200|859ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|771ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|699ms
+-> request: /sso/ping
+-> GET /sso/ping,200|923ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|778ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|853ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|779ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|695ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /sso/ping
+-> GET /sso/ping,200|948ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|892ms
+-> request: /sso/ping
+-> GET /sso/ping,200|546ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|546ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|417ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|403ms
+-> request: /sso/ping
+-> GET /sso/ping,200|611ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|386ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|383ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|795ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|411ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|637ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|359ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|414ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|464ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|400ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /sso/ping
+-> GET /sso/ping,200|549ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|643ms
+-> request: /sso/ping
+-> GET /sso/ping,200|916ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|984ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|800ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /sso/ping
+-> GET /sso/ping,200|913ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|676ms
+-> request: /sso/ping
+-> GET /sso/ping,200|867ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|694ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|749ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|1125ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|946ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|616ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /sso/ping
+-> GET /sso/ping,200|573ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+<- 401 GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|589ms
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|415ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /v1/api/sso/validate?gw=1
+-> GET /v1/api/iserver/account/trades
+-> GET /v1/api/sso/validate?gw=1,401|417ms
+<- 401 GET /v1/api/iserver/account/trades
+-> request: /sso/ping
+-> GET /sso/ping,200|813ms
+-> request: /sso/ping
+-> request: /sso/ping
+-> GET /sso/ping,200|729ms
+-> request: /sso/ping
+-> GET /sso/ping,200|606ms
+-> request: /sso/ping
+-> GET /sso/ping,200|559ms
+-> request: /sso/ping
+-> GET /sso/ping,200|562ms
+-> request: /sso/ping
+-> GET /sso/ping,200|889ms
+-> request: /sso/ping
+-> GET /sso/ping,200|542ms
+-> request: /sso/ping
+-> GET /sso/ping,200|528ms
+-> request: /sso/ping
+-> GET /sso/ping,200|565ms
+-> request: /sso/ping
+-> GET /sso/ping,200|560ms
+-> request: /sso/ping
+-> GET /sso/ping,200|600ms
+-> request: /sso/ping
+-> GET /sso/ping,200|618ms
+-> request: /sso/ping
+-> GET /sso/ping,200|608ms
+-> request: /sso/ping
+-> GET /sso/ping,200|609ms
+-> request: /sso/ping
+-> GET /sso/ping,200|562ms
+-> request: /sso/ping
+-> GET /sso/ping,200|543ms
+-> request: /sso/ping
+-> request: /sso/ping
+-> request: /sso/ping
+-> request: /sso/ping
+-> request: /sso/ping
+-> GET /sso/ping,200|909ms
+-> GET /sso/ping,200|734ms
+-> GET /sso/ping,200|724ms
+-> GET /sso/ping,200|927ms
+-> request: /sso/ping
+-> GET /sso/ping,200|657ms
+-> request: /sso/ping
+-> GET /sso/ping,200|683ms
+-> request: /sso/ping
+-> GET /sso/ping,200|623ms
+-> request: /sso/ping
+-> GET /sso/ping,200|652ms
